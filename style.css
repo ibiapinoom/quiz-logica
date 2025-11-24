@@ -1,0 +1,163 @@
+/* ===========================
+   RESET BÁSICO
+   =========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===========================
+   BODY / LAYOUT GERAL
+   =========================== */
+body {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background: linear-gradient(135deg, #eef2f3, #d9e3f0);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: #333;
+}
+
+/* ===========================
+   CONTAINER CENTRAL
+   =========================== */
+.container {
+  width: 100%;
+  max-width: 650px;
+  background: #ffffff;
+  padding: 35px 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  animation: fadeIn 0.5s ease;
+}
+
+/* Animação de entrada */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===========================
+   TÍTULO
+   =========================== */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #2c3e50;
+  letter-spacing: 0.5px;
+}
+
+/* ===========================
+   PERGUNTA ATUAL
+   =========================== */
+#question {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  color: #34495e;
+  line-height: 1.4;
+}
+
+/* ===========================
+   OPÇÕES DE RESPOSTA
+   =========================== */
+.option {
+  border: 1px solid #d0d7e0;
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #f8f9fb;
+  transition: 0.2s ease-in-out;
+  font-size: 16px;
+}
+
+/* Hover suave */
+.option:hover {
+  background: #eef5ff;
+  border-color: #b6cffb;
+}
+
+/* Quando o usuário seleciona */
+.option.selected {
+  background: #e4edff;
+  border-color: #6fa0ff;
+  font-weight: 600;
+}
+
+/* Resposta correta */
+.option.correct {
+  background: #d5f6e1;
+  border-color: #2ecc71;
+  color: #1e8b4a;
+  font-weight: 600;
+}
+
+/* Resposta errada */
+.option.incorrect {
+  background: #ffe1e1;
+  border-color: #f05a5a;
+  color: #a12727;
+  font-weight: 600;
+}
+
+/* ===========================
+   BOTÃO PRÓXIMA
+   =========================== */
+#next-btn {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  margin-top: 10px;
+  border-radius: 8px;
+  background: #3498db;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+/* Hover bonito */
+#next-btn:hover {
+  background: #2d82c3;
+}
+
+/* Quando desabilitado */
+#next-btn:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+}
+
+/* ===========================
+   RESULTADO FINAL
+   =========================== */
+#result {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  color: #2c3e50;
+  padding: 15px;
+  border-radius: 10px;
+  background: #f0f5ff;
+  border: 1px solid #bcd0ff;
+  animation: fadeIn 0.5s ease;
+}
+
+/* ===========================
+   CLASSES DE UTILIDADE
+   =========================== */
+.hidden {
+  display: none;
+}
